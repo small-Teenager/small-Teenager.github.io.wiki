@@ -53,5 +53,8 @@ hexo g
 
 hexo d
 
+## hexo 新建页面
+../source/_post目录下 hexo new "新建页面"
+
 ## hexo 添加站内搜索
 npm i hexo-generator-search --save
